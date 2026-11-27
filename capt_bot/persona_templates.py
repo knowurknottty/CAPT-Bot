@@ -37,7 +37,7 @@ _SOURCE = "andrewyng/openworker coworker/personas/ (MIT)"
 _ID_RE = re.compile(r"^[a-z0-9][a-z0-9_-]{0,63}$")
 _NAME_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$")
 # Cognition postures only. Bypass/auto-approve modes are rejected at parse.
-_VALID_MODES = {"discuss", "plan", "interactive", "custom", "auto-approve"}
+_VALID_MODES = {"discuss", "plan", "interactive", "custom"}
 _VALID_TEAM = {"lead", "worker", None}
 _VALID_TIERS = {"core", "optional"}
 _MAX_APPROVAL_GUIDANCE = 2400
