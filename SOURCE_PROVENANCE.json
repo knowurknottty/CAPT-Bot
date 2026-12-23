@@ -455,6 +455,91 @@
       "path": "tests/capt_runtime/test_sandbox_lease_service.py",
       "sha256": "41e0e010632300b6450656ac9058106fff9d3ac2767d5f69bd3a912a562d15e0",
       "origin": "source"
+    },
+    {
+      "path": "capt_bot/permission.py",
+      "sha256": "3a3a036db3fb209d8804b248203285607b3b5700f0ca1799a8c86e26b562da8b",
+      "origin": "openworker"
+    },
+    {
+      "path": "capt_bot/inbox_projection.py",
+      "sha256": "10ceedb2f38874e5331b95eaa55cfa9d34ef5b8233ad6549a8ecb4763039f6a0",
+      "origin": "openworker"
+    },
+    {
+      "path": "capt_bot/cognition_receipts.py",
+      "sha256": "a0ef9771d5440a3bc83bbaaefc9a9ee207817ca129bbc17a26018c33b7aa4180",
+      "origin": "openworker"
+    },
+    {
+      "path": "capt_bot/persona_templates.py",
+      "sha256": "af6d05f8018ce1679068e2c0f2b8dffaa14e6e54a52a774ca01a344417f195b1",
+      "origin": "openworker"
+    },
+    {
+      "path": "capt_bot/skill_packaging.py",
+      "sha256": "892f17fc6b5524a159aaa82d2fe1686d95ff85b80744406f36c0a771ada0f8a7",
+      "origin": "openworker"
+    },
+    {
+      "path": "capt_bot/context_compaction.py",
+      "sha256": "d26559958674eff592cba9035a362418036c8a64279a9f29fbd9476ec3771358",
+      "origin": "openworker"
+    },
+    {
+      "path": "capt_bot/reviewer_rules.py",
+      "sha256": "e2f433203966c73f477dbc08dea5643c349e376ede5bed6aa953d8eb80ed25d3",
+      "origin": "openworker"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha256": "073e163e21867c93add8c821f2d55e24319dad37a09a41b217fbb999a4c2d763",
+      "origin": "openworker"
+    },
+    {
+      "path": "tests/capt_bot/test_permission.py",
+      "sha256": "36103629706e73c5d88d4e31b330d2e2d530e4a8c40046651edfff7acb6776ce",
+      "origin": "openworker"
+    },
+    {
+      "path": "tests/capt_bot/test_inbox_projection.py",
+      "sha256": "3a705fe620ef22a499c1e3473b5077db2b0fa9af0262ba1ea163122ad567e282",
+      "origin": "openworker"
+    },
+    {
+      "path": "tests/capt_bot/test_cognition_receipts.py",
+      "sha256": "3191ab1fbbd365b60be2985bdc5b1544b7582c8ee607b20cfe3168b8b4bd869f",
+      "origin": "openworker"
+    },
+    {
+      "path": "tests/capt_bot/test_persona_templates.py",
+      "sha256": "9ce11363a86831cd4f5bbfcdac3c4edbb2922a3b7df5252999571d444091e824",
+      "origin": "openworker"
+    },
+    {
+      "path": "tests/capt_bot/test_skill_packaging.py",
+      "sha256": "9349860126c846cbba10563e317b660f7a26f11c1964c3e3a506049e3c2e5ce9",
+      "origin": "openworker"
+    },
+    {
+      "path": "tests/capt_bot/test_context_compaction.py",
+      "sha256": "c0ef953609333e04c8fc1ec5c00c24dcde0549757d6db412ac807bc33bb03136",
+      "origin": "openworker"
+    },
+    {
+      "path": "tests/capt_bot/test_reviewer_rules.py",
+      "sha256": "c6eb77aecf056efb467483625f04bc1a8bba115acac38207364021774e0dc651",
+      "origin": "openworker"
+    }
+  ],
+  "thirdPartySources": [
+    {
+      "name": "openworker",
+      "repository": "andrewyng/openworker",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2024 Andrew Ng",
+      "adaptedModules": "capt_bot/permission.py, inbox_projection.py, cognition_receipts.py, persona_templates.py, skill_packaging.py, context_compaction.py, reviewer_rules.py",
+      "note": "Judgment-layer patterns ported and adapted; execution authority, bypass modes, and durable grants deliberately not carried over."
     }
   ]
 }
